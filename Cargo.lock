@@ -3544,7 +3544,7 @@ dependencies = [
 [[package]]
 name = "dynamo-multimodal"
 version = "0.2.54"
-source = "git+https://github.com/ai-dynamo/frontend-crates.git?rev=79b06cd91d02cf1d2c2feb9538ec91e50ca1bf81#79b06cd91d02cf1d2c2feb9538ec91e50ca1bf81"
+source = "git+https://github.com/ai-dynamo/frontend-crates.git?rev=b4c65c3a83a7226bf4856d41486e732fde0ee797#b4c65c3a83a7226bf4856d41486e732fde0ee797"
 dependencies = [
  "base64 0.22.1",
  "blake3",
